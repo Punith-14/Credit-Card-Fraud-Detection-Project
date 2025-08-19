@@ -1,0 +1,20 @@
+# .gitignore file
+.env
+__pycache__/
+*.pyc
+
+.vscode/
+
+# raw data because it is of size 143 mb
+data/raw_data/creditcard.csv
+
+# processed data because it is of size 143 mb
+data/cleaned_creditcard.csv
+
+# Python virtual environment
+.venv/
+# System files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
