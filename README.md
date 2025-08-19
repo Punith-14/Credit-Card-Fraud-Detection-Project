@@ -110,9 +110,9 @@ Day9/
 ├── fraud_pipeline.pkl            # Trained machine learning pipeline (preprocessing + model)
 ├── feature_medians.pkl           # Pickled median values for anonymized features (V1-V28)
 ├── data/
-│   ├── cleaned_creditcard.csv    # Cleaned and preprocessed dataset ready for modeling
+│   ├── cleaned_creditcard.csv    # Cleaned and preprocessed dataset ready for modeling       
 │   └── raw_data/
-│       └── creditcard.csv        # Original raw credit card transactions data from Kaggle
+│       └── creditcard.csv        # Original raw credit card transactions data from Kaggle   ## dowload from the given link as it is taking 143 mb
 ├── images/
 │   ├── 01_fraud_distribution.png           # Fraud distribution plot (class imbalance visualization)
 │   ├── 02_confusion_matrix_weighted.png    # Confusion matrix for class-weighted model
